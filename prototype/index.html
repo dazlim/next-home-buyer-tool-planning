@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Home Buyer - Upgrading your home and loan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="container-wide">
+            <span>The RBA has held the cash rate. Review your home loan today.</span>
+            <button class="btn-banner">Talk to a broker</button>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="container-wide">
+            <div class="header-left">
+                <a href="/" class="logo">
+                    <span class="logo-icon">●</span>
+                    <span class="logo-text">realestate.com.au</span>
+                </a>
+                <nav class="main-nav">
+                    <a href="#" class="nav-link">Compare home loans</a>
+                    <a href="#" class="nav-link">Mortgage brokers</a>
+                    <a href="#" class="nav-link">Calculators ∨</a>
+                    <a href="#" class="nav-link">News & guides</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <a href="#" class="nav-link">Sign in</a>
+                <button class="btn btn-primary-sm">Join</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub Navigation -->
+    <div class="sub-nav">
+        <div class="container-wide">
+            <nav class="sub-nav-links">
+                <a href="#" class="sub-nav-link">First home buyer</a>
+                <a href="#" class="sub-nav-link active">Buying your next home</a>
+                <a href="#" class="sub-nav-link">Refinance</a>
+                <a href="#" class="sub-nav-link">Property investment</a>
+            </nav>
+            <div class="sub-nav-actions">
+                <a href="#" class="sub-nav-action">Search properties</a>
+                <a href="#" class="sub-nav-action">Need help?</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-v2">
+        <div class="container-wide">
+            <div class="hero-content-v2">
+                <div class="hero-text">
+                    <h1>Upgrading your home and loan</h1>
+                    <p>You look for your next place and we'll look for the best loan to match your needs.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary btn-large">Talk to our team</button>
+                        <button class="btn btn-secondary-outline btn-large">Explore your options</button>
+                    </div>
+                </div>
+                <div class="hero-image-v2">
+                    <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&h=600&fit=crop" 
+                         alt="Family in front of their home" 
+                         class="hero-img"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hero-placeholder">
+                        <span>👨‍👩‍👧‍👦 Family Photo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Path Finder - Inline Tool -->
+    <section class="quick-path-finder" id="quickPathFinder">
+        <div class="container">
+            <div class="tool-header">
+                <h2>🏠 What's Your Best Path to Move Home?</h2>
+                <p>Answer 3 quick questions to get your personalized recommendation</p>
+                <span class="time-badge">⏱️ Takes 30 seconds</span>
+            </div>
+
+            <div class="qpf-content" id="qpfContent">
+                <!-- Question Screen -->
+                <div class="qpf-questions" id="qpfQuestions">
+                    <div class="question-group">
+                        <label class="question-label">1. Do you currently own your home?</label>
+                        <div class="radio-group">
+                            <label class="radio-card">
+                                <input type="radio" name="owns" value="yes">
+                                <span class="radio-content">
+                                    <span class="radio-icon">🏠</span>
+                                    <span class="radio-text">Yes</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="owns" value="no">
+                                <span class="radio-content">
+                                    <span class="radio-icon">🔑</span>
+                                    <span class="radio-text">No</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">2. Have you found your next property?</label>
+                        <div class="radio-group vertical">
+                            <label class="radio-card">
+                                <input type="radio" name="found" value="found">
+                                <span class="radio-content">
+                                    <span class="radio-icon">✅</span>
+                                    <span class="radio-text">Yes, I've found it</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="found" value="looking">
+                                <span class="radio-content">
+                                    <span class="radio-icon">🔍</span>
+                                    <span class="radio-text">I'm actively looking</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="found" value="exploring">
+                                <span class="radio-content">
+                                    <span class="radio-icon">💭</span>
+                                    <span class="radio-text">Just starting to explore</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">3. What's your biggest concern?</label>
+                        <div class="radio-group vertical">
+                            <label class="radio-card">
+                                <input type="radio" name="concern" value="deposit">
+                                <span class="radio-content">
+                                    <span class="radio-icon">💰</span>
+                                    <span class="radio-text">Having enough deposit</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="concern" value="timing">
+                                <span class="radio-content">
+                                    <span class="radio-icon">⏰</span>
+                                    <span class="radio-text">Coordinating the timing</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="concern" value="finding">
+                                <span class="radio-content">
+                                    <span class="radio-icon">🔎</span>
+                                    <span class="radio-text">Not finding the right property</span>
+                                </span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="concern" value="costs">
+                                <span class="radio-content">
+                                    <span class="radio-icon">💸</span>
+                                    <span class="radio-text">Managing the costs</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large" id="qpfGetRecommendation">
+                        Get My Recommendation
+                    </button>
+                </div>
+
+                <!-- Results Screen -->
+                <div class="qpf-results" id="qpfResults" style="display: none;">
+                    <div class="result-header">
+                        <span class="result-icon">✨</span>
+                        <h3 id="resultTitle">Your Recommended Path</h3>
+                    </div>
+
+                    <div class="result-why" id="resultWhy">
+                        <!-- Dynamic content -->
+                    </div>
+
+                    <div class="result-what" id="resultWhat">
+                        <!-- Dynamic content -->
+                    </div>
+
+                    <div class="result-details" id="resultDetails">
+                        <!-- Dynamic content -->
+                    </div>
+
+                    <div class="result-next-steps" id="resultNextSteps">
+                        <!-- Dynamic content -->
+                    </div>
+
+                    <div class="result-cta">
+                        <button class="btn btn-primary btn-large">
+                            🎯 Speak to a Broker - Free Consultation
+                        </button>
+                    </div>
+
+                    <div class="result-alternatives">
+                        <p class="alternatives-label">Want more detail?</p>
+                        <div class="alternatives-buttons">
+                            <button class="btn btn-secondary-sm" id="btnSeeAllOptions">See All Options</button>
+                            <button class="btn btn-secondary-sm" id="btnDecisionWizard">Try Decision Wizard</button>
+                            <button class="btn btn-secondary-sm">Calculate Costs</button>
+                        </div>
+                    </div>
+
+                    <button class="btn-link" id="qpfStartOver">← Start Over</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Steps Cards -->
+    <section class="next-steps-v2">
+        <div class="container">
+            <h2>Next steps toward your next home loan</h2>
+            <p class="section-subtitle">Wherever you're at in your home loan journey, we'll help you take the next step.</p>
+            
+            <div class="photo-cards-grid">
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop" 
+                         alt="Find a better home loan" 
+                         class="photo-card-bg"
+                         onerror="this.style.display='none';">
+                    <div class="photo-card-overlay">
+                        <h3>Find a better home loan</h3>
+                        <p>Find a better loan for your needs, whether it offers a cheaper rate or features that help you reach your goals sooner.</p>
+                        <a href="#" class="card-link-white">Compare home loans →</a>
+                    </div>
+                </div>
+                
+                <div class="photo-card photo-card-branded">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=400&fit=crop" 
+                         alt="Need to borrow more?" 
+                         class="photo-card-bg"
+                         onerror="this.style.display='none';">
+                    <div class="photo-card-overlay">
+                        <h3>Need to borrow more?</h3>
+                        <p>Award-winning lender, loved for maximising borrowing power. Mortgage Choice Freedom loan experts are here to help you secure your dream home.</p>
+                        <div class="brand-logo-small">
+                            <span class="mc-logo-text">Mortgage Choice</span>
+                            <span class="mc-logo-subtext">FREEDOM</span>
+                        </div>
+                        <a href="#" class="card-link-white">Check now →</a>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&h=400&fit=crop" 
+                         alt="Find a local broker" 
+                         class="photo-card-bg"
+                         onerror="this.style.display='none';">
+                    <div class="photo-card-overlay">
+                        <h3>Find a local broker</h3>
+                        <p>Over 1,000 brokers nationally helping people secure home loans for more than 30 years.</p>
+                        <a href="#" class="card-link-white">Connect with a broker →</a>
+                    </div>
+                </div>
+                
+                <div class="photo-card photo-card-branded">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&h=400&fit=crop" 
+                         alt="Refinance fast and save" 
+                         class="photo-card-bg"
+                         onerror="this.style.display='none';">
+                    <div class="photo-card-overlay">
+                        <h3>Refinance fast and save</h3>
+                        <p>Save thousands in interest, pay off your loan faster, unlock equity, or consolidate debt with Mortgage Choice Freedom's fair value features.</p>
+                        <div class="brand-logo-small">
+                            <span class="mc-logo-text">Mortgage Choice</span>
+                            <span class="mc-logo-subtext">FREEDOM</span>
+                        </div>
+                        <a href="#" class="card-link-white">Start now →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decision Wizard Section -->
+    <section class="decision-wizard" id="decisionWizard">
+        <div class="container">
+            <div class="wizard-intro" id="wizardIntro">
+                <h2>Need more personalized guidance?</h2>
+                <p>Try our Decision Wizard - a 3-minute conversational tool that creates a comprehensive plan based on your specific situation.</p>
+                <div class="wizard-features">
+                    <span class="feature-badge">✓ Personalized recommendations</span>
+                    <span class="feature-badge">✓ Financial calculations</span>
+                    <span class="feature-badge">✓ Timeline planning</span>
+                </div>
+                <button class="btn btn-primary btn-large" id="startWizard">
+                    Start Decision Wizard
+                </button>
+            </div>
+
+            <div class="wizard-container" id="wizardContainer" style="display: none;">
+                <div class="wizard-header">
+                    <div class="wizard-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="wizardProgress" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text" id="wizardProgressText">Question 1 of 7</span>
+                    </div>
+                    <button class="wizard-close" id="closeWizard">✕</button>
+                </div>
+
+                <div class="wizard-content" id="wizardContent">
+                    <!-- Dynamic question content -->
+                </div>
+
+                <div class="wizard-footer">
+                    <button class="btn btn-secondary" id="wizardBack" style="display: none;">
+                        ← Back
+                    </button>
+                    <button class="btn btn-primary" id="wizardNext" disabled>
+                        Continue →
+                    </button>
+                </div>
+            </div>
+
+            <div class="wizard-results" id="wizardResults" style="display: none;">
+                <!-- Wizard results will go here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Mortgage Calculator Section -->
+    <section class="calculator-section-v2">
+        <div class="container">
+            <div class="calculator-split">
+                <div class="calculator-left">
+                    <h2>Mortgage calculator</h2>
+                    <p>Estimate a property's affordability based on key loan variables.</p>
+                    <a href="#" class="btn btn-secondary">Start calculating</a>
+                </div>
+                <div class="calculator-right">
+                    <div class="calculator-widget">
+                        <div class="budget-card">
+                            <div class="budget-header">Your monthly budget</div>
+                            <div class="budget-amount-display">$4,339</div>
+                            <div class="budget-breakdown">
+                                <div class="budget-item">
+                                    <span class="budget-dot" style="background: #FF6B35;"></span>
+                                    <span>Borrowing</span>
+                                    <span>$3,225</span>
+                                </div>
+                                <div class="budget-item">
+                                    <span class="budget-dot" style="background: #FFB84D;"></span>
+                                    <span>Expenses</span>
+                                    <span>$914</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="calculator-details">
+                            <div class="calc-row">
+                                <span class="calc-label">Estimated property price</span>
+                                <span class="calc-value">$1,000,000</span>
+                            </div>
+                            <div class="calc-row">
+                                <span class="calc-label">Deposit</span>
+                                <span class="calc-value">$200,000</span>
+                            </div>
+                            <div class="calc-row">
+                                <span class="calc-label">Home loan term</span>
+                                <span class="calc-value">30 years</span>
+                            </div>
+                            <div class="calc-row">
+                                <span class="calc-label">Interest rate</span>
+                                <span class="calc-value">6.9%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information Cards -->
+    <section class="info-cards-v2">
+        <div class="container">
+            <div class="info-cards-grid">
+                <div class="info-card-v2">
+                    <h3>How much can you borrow?</h3>
+                    <p>Find out if you can borrow enough to buy your next home without having to sell first.</p>
+                    <a href="#" class="card-link-teal">Calculate borrowing power →</a>
+                </div>
+                <div class="info-card-v2">
+                    <h3>Estimate stamp duty and fees</h3>
+                    <p>Get a quick estimate of stamp duty and other fees you'll need to pay upfront when you buy a property.</p>
+                    <a href="#" class="card-link-teal">Calculate stamp duty →</a>
+                </div>
+                <div class="info-card-v2">
+                    <h3>Track your home loan</h3>
+                    <p>Be smarter with your finances and get the best deal on your home loan.</p>
+                    <a href="#" class="card-link-teal">Start tracking →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mortgage Choice Freedom Featured Section -->
+    <section class="mc-freedom-section">
+        <div class="container">
+            <div class="mc-freedom-content">
+                <div class="mc-freedom-left">
+                    <div class="mc-freedom-logo">
+                        <div class="mc-logo-main">
+                            <span class="mc-logo-text-large">Mortgage Choice</span>
+                            <span class="mc-logo-subtext-large">FREEDOM</span>
+                        </div>
+                        <div class="mc-logo-powered">Powered by Athena</div>
+                    </div>
+                    <h2>Make a confident move with maximised borrowing power</h2>
+                    <p>Award-winning lender, Mortgage Choice Freedom — Powered by Athena, is designed for confident moves.</p>
+                    <ul class="mc-features-list">
+                        <li>Maximise your borrowing to secure your next home</li>
+                        <li>Flexible loan features designed to suit your needs</li>
+                        <li>Expert support to guide you</li>
+                    </ul>
+                    <div class="mc-cta-group">
+                        <button class="btn btn-primary btn-large">Get started</button>
+                        <button class="btn btn-secondary-outline-white btn-large">See the details</button>
+                    </div>
+                </div>
+                <div class="mc-freedom-right">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop" 
+                         alt="Couple planning their home purchase" 
+                         class="mc-freedom-img"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="mc-freedom-placeholder">
+                        <span>👫 Couple Planning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guides Section -->
+    <section class="guides-section">
+        <div class="container">
+            <h2>Guides to help you buy your next home</h2>
+            <div class="cards-grid-4">
+                <div class="guide-card">
+                    <div class="guide-image">📚</div>
+                    <h3>10 loan myths about buying a home</h3>
+                    <a href="#" class="card-link">View guide →</a>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-image">🏡</div>
+                    <h3>How bridging loans work</h3>
+                    <a href="#" class="card-link">View guide →</a>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-image">💡</div>
+                    <h3>How to buy and sell at the same time</h3>
+                    <a href="#" class="card-link">View guide →</a>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-image">📊</div>
+                    <h3>How does offset work</h3>
+                    <a href="#" class="card-link">View guide →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Broker Section -->
+    <section class="broker-section">
+        <div class="container">
+            <h2>Mortgage brokers in your area</h2>
+            <p class="section-subtitle">Get help from local mortgage experts who can guide you through the process</p>
+            
+            <div class="broker-search">
+                <input type="text" placeholder="Enter your suburb" class="search-input">
+                <button class="btn btn-primary">Search</button>
+            </div>
+
+            <div class="broker-list">
+                <div class="broker-card">
+                    <div class="broker-avatar">👤</div>
+                    <div class="broker-info">
+                        <h4>Sam Thompson</h4>
+                        <p>Mortgage Choice - Northshore</p>
+                        <div class="broker-rating">★★★★★ 4.9</div>
+                    </div>
+                    <button class="btn btn-secondary-sm">Get in touch</button>
+                </div>
+                <div class="broker-card">
+                    <div class="broker-avatar">👤</div>
+                    <div class="broker-info">
+                        <h4>Rachel Pappas</h4>
+                        <p>Mortgage Choice - Eastern Suburbs</p>
+                        <div class="broker-rating">★★★★★ 5.0</div>
+                    </div>
+                    <button class="btn btn-secondary-sm">Get in touch</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I use the equity in my current home as a deposit?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, if you have enough equity in your current home, you can use it as a deposit for your next property purchase.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        When is a bridging loan?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A bridging loan is a short-term loan that helps you buy your next home before selling your current one.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What costs are involved when using a property loan?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Costs typically include interest, application fees, valuation fees, legal fees, and stamp duty.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="quick-path-finder.js"></script>
+    <script src="decision-wizard.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

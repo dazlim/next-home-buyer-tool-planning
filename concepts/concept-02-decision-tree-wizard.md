@@ -288,10 +288,319 @@ wp-content/plugins/mc-decision-wizard/
 - Mortgage Choice branding on results
 - Consistent with existing page design
 
-## Open Questions
-1. How many outcome paths should we support? (4? 6? 10?)
-2. Do we need legal approval for decision tree logic?
-3. Should we integrate property valuation API?
-4. How do we handle edge cases (complex situations)?
-5. What happens if user doesn't fit any outcome path?
-6. Should we offer "speak to human" escape at every question?
+## Insights from Move Modeller Analysis (Jan 2026)
+
+### Critical Learnings from Live Testing
+
+**Move Modeller Deep Dive:**
+- **5-step wizard**: Current Property → New Property → Timeline → Options → Next Actions
+- **Requires**: Property addresses, loan balances, savings, extra borrowing
+- **Shows**: Real property valuations (AVM), confidence levels, cost ranges
+- **Output**: Detailed scenario comparison with side-by-side costs
+- **Time**: 5-10 minutes
+- **User**: Ready buyers (high commitment)
+
+**Our Positioning:**
+- **3-4 steps** (not 5+)
+- **3 minutes** (not 10)
+- **Medium depth** (between Quick Path and Move Modeller)
+- **Optional property details** (work with or without)
+- **User**: Serious considerers (medium commitment)
+
+### Features We MUST Add
+
+**1. Equity Calculator (Like Move Modeller Step 1)**
+
+Add new question early in flow:
+
+```
+Q3a: About how much is your current home worth?
+[Slider: $300k - $3M] or [Not sure - we'll estimate]
+
+Q3b: How much do you still owe on your mortgage?
+[Slider: $0 - property value] or [I own it outright]
+
+→ Calculate and display:
+┌──────────────────────────────────────┐
+│ ✓ Your available equity: ~$360,000   │
+│                                      │
+│ This could help you buy up to:      │
+│ ~$900,000 - $1.2M (with bridging)    │
+└──────────────────────────────────────┘
+```
+
+**Why critical:**
+- Move Modeller starts with this for a reason
+- Users need to know buying power
+- Validates bridging is feasible
+- Builds confidence in recommendations
+
+**2. Scenario Comparison (Like Move Modeller Step 4)**
+
+Update results screen to show side-by-side:
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│              Your Three Options Compared                    │
+├──────────────────┬──────────────────┬──────────────────────┤
+│  SELL FIRST      │  BUY FIRST       │  CONDITIONAL         │
+│                  │  (Bridging)      │  PURCHASE            │
+├──────────────────┼──────────────────┼──────────────────────┤
+│ ✓ No bridging    │ ✓ Secure dream   │ ✓ Coordinated        │
+│   costs          │   home first     │   timing             │
+│ ✓ Clear budget   │ ✓ No temporary   │ ✓ No bridging        │
+│                  │   housing        │   costs              │
+│ ✗ Time pressure  │ ✗ Bridging costs │ ✗ Harder in hot      │
+│ ✗ May need temp  │ ✗ Requires equity│   markets            │
+│   housing        │                  │                      │
+├──────────────────┼──────────────────┼──────────────────────┤
+│ Timeline:        │ Timeline:        │ Timeline:            │
+│ 12-20 weeks      │ 8-16 weeks       │ 12-24 weeks          │
+│                  │                  │                      │
+│ Costs:           │ Costs:           │ Costs:               │
+│ $8-15K           │ $15-25K          │ $8-15K               │
+│ (moving, agent)  │ (bridging + std) │ (standard only)      │
+│                  │                  │                      │
+│ Risk Level:      │ Risk Level:      │ Risk Level:          │
+│ ⚠ Medium         │ ⚠⚠ Medium-High   │ ⚠ Medium             │
+├──────────────────┼──────────────────┼──────────────────────┤
+│ [Learn More]     │ [Learn More] ⭐  │ [Learn More]         │
+└──────────────────┴──────────────────┴──────────────────────┘
+
+⭐ RECOMMENDED based on your situation
+```
+
+**Why critical:**
+- Move Modeller's core value is scenario comparison
+- Users need to see trade-offs visually
+- Side-by-side enables informed decisions
+- Justifies 3-minute time investment
+
+**3. Timeline Visualization (Like Move Modeller)**
+
+For each scenario, show visual timeline:
+
+```
+BUY FIRST WITH BRIDGING TIMELINE:
+═════════════════════════════════════════════════════
+
+TODAY ──→ Pre-approve ──→ Buy new ──→ Move in ──→ Sell current ──→ Pay off bridge
+         (2-4 weeks)    (4 weeks)   (2 weeks)   (8-20 weeks)
+
+Cost per month: $3,500
+Total bridging period: ~4 months
+Total bridging cost: ~$14,000
+```
+
+**Why critical:**
+- Time is a major anxiety point
+- Visual timeline reduces overwhelm
+- Shows realistic expectations
+- Matches Move Modeller pattern
+
+**4. Cost Transparency (Like Move Modeller)**
+
+Show detailed cost breakdown:
+
+```
+💰 ESTIMATED COSTS - BUY FIRST WITH BRIDGING
+
+Bridging Finance:
+• Monthly cost: $2,500-4,000
+• Duration: 3-6 months
+• Total: $10,000-16,000
+
+Standard Buying Costs:
+• Stamp duty: ~$25,000 (varies by state)
+• Legal fees: ~$1,500-3,000
+• Moving costs: ~$2,000-5,000
+
+Your Current Property Sale:
+• Agent fees: ~$15,000-20,000
+• Marketing: ~$3,000-5,000
+
+TOTAL MOVING COST: ~$55,000-70,000
+
+⚠ These are estimates. Your broker will calculate exact costs.
+```
+
+**Why critical:**
+- Move Modeller shows ranges, not single numbers
+- Transparency builds trust
+- Users need realistic cost expectations
+- Reduces broker call surprises
+
+**5. Optional Property Address (Like Move Modeller Step 2)**
+
+```
+Q4: Have you found a specific property?
+
+○ Yes, I've found one [Show address search]
+○ No, still looking [Skip address, ask target price range]
+
+IF YES:
+┌───────────────────────────────────────────┐
+│ 📍 Enter property address (optional):     │
+│ [                                    ] 🔍 │
+│                                           │
+│ Or enter your target budget:             │
+│ $ [____________]                          │
+└───────────────────────────────────────────┘
+
+IF NO:
+┌───────────────────────────────────────────┐
+│ What's your target price range?           │
+│ [Slider: $400K - $3M]                     │
+└───────────────────────────────────────────┘
+```
+
+**Why critical:**
+- Move Modeller supports both user states
+- Broadens appeal
+- Tool still provides value without address
+- Can add property API in Phase 2
+
+### Updated Question Flow
+
+**Revised Structure (3-4 minutes):**
+
+1. **Situation** (existing Q1)
+2. **Property ownership** (existing Q2)
+3. **Current Property Equity** ← NEW
+   - Property value estimate
+   - Mortgage balance
+   - Calculate available equity
+4. **Target Property** ← ENHANCED
+   - Found vs looking
+   - Address or price range
+   - Optional: Savings available
+5. **Timeline & Priorities** (existing Q5-7 combined)
+6. **Results: Scenario Comparison** ← ENHANCED
+   - Side-by-side comparison
+   - Timeline visualizations
+   - Cost breakdowns
+   - Clear recommendation + alternatives
+
+**Total questions: ~7-8 (vs current 7)**
+**Time: 3-4 minutes** (acceptable for serious considerers)
+
+### Design System Updates
+
+**From Move Modeller:**
+- ✅ Progress indicator (always visible)
+- ✅ Large property value sliders
+- ✅ Currency auto-formatting ($XXX,XXX)
+- ✅ Confidence indicators ("Based on limited data...")
+- ✅ Helper text for every input
+- ✅ Educational callouts (blue boxes)
+- ✅ Professional color scheme (teal + navy)
+
+**Mobile-First:**
+- One question per screen on mobile
+- Large touch targets (48px+)
+- Swipe to advance/back
+- Minimal typing (sliders, radio, checkboxes)
+
+**Visual Polish:**
+- Material-UI components (or similar)
+- Smooth transitions between questions
+- Progress bar animation
+- Success states (checkmarks)
+- Loading state before results
+
+### What NOT to Copy
+
+**Avoid Move Modeller Complexity:**
+- ❌ Don't require property address (make optional)
+- ❌ Don't show "Low confidence" without explanation
+- ❌ Don't display N/A data (looks incomplete)
+- ❌ Don't enforce strict linear flow (allow back button)
+- ❌ Don't ask about renovation borrowing (too detailed for us)
+
+**Keep Our Advantages:**
+- ✅ Faster (3-4 min vs 10 min)
+- ✅ More educational
+- ✅ Less intimidating
+- ✅ Optional detailed inputs
+
+### Technical Considerations
+
+**Phase 1 (MVP):**
+- ✅ Equity calculator
+- ✅ Scenario comparison (3 options)
+- ✅ Timeline visualization (text-based)
+- ✅ Cost transparency (ranges)
+- ✅ Optional property address
+- ✅ Mobile-responsive
+
+**Phase 2 (Future):**
+- Property valuation API integration
+- Interactive timeline slider
+- Save/resume functionality
+- Share results with partner
+- Broker matching by location
+
+**WordPress Implementation:**
+- Vue.js or React for complex state
+- JSON-based decision tree
+- Client-side calculations
+- No backend needed (privacy-first)
+- Analytics tracking each step
+
+### Updated Success Metrics
+
+Based on Move Modeller benchmarks:
+
+| Metric | Target | Rationale |
+|--------|--------|-----------|
+| Completion rate | >45% | Move Modeller likely ~30-40% (more complex) |
+| Time to complete | 3-4 min | Faster than Move Modeller (5-10 min) |
+| CTA click rate | >30% | Match industry standard |
+| Lead quality | >3.5/5 | Same as Move Modeller goal |
+| Mobile completion | >50% | Mobile-first design |
+
+### Competitive Positioning
+
+```
+────────────────────────────────────────────────
+                    DETAIL/DEPTH
+                         ↑
+                         │
+          Move Modeller  │  (10 min, high commitment)
+                    ●    │
+                         │
+                         │
+      Decision Wizard ●  │  (3 min, medium commitment)
+                         │
+                         │
+    Quick Path Finder ●  │  (30 sec, low commitment)
+                         │
+                         ├──────────────────────→
+                         0           TIME/EFFORT
+```
+
+**Our Strategy:**
+- Quick Path: Top of funnel (awareness)
+- Decision Wizard: Middle of funnel (consideration)
+- Move Modeller: Bottom of funnel (broker-assisted decision)
+
+**We're not competing** - we're feeding qualified leads to brokers who then use Move Modeller for final calculations.
+
+---
+
+## Open Questions (Updated)
+
+1. ~~How many outcome paths should we support? (4? 6? 10?)~~ → **3 main paths** (Sell first, Buy first, Conditional) ✅
+2. Do we need legal approval for decision tree logic? → **Yes, consult legal team on disclaimers**
+3. ~~Should we integrate property valuation API?~~ → **Phase 2, use sliders for Phase 1** ✅
+4. How do we handle edge cases (complex situations)? → **"Speak to broker" escape at results**
+5. What happens if user doesn't fit any outcome path? → **Show all 3 with neutral weighting**
+6. ~~Should we offer "speak to human" escape at every question?~~ → **Yes, subtle link in progress bar** ✅
+7. **NEW:** Should we calculate LVR and show borrowing capacity? → **Phase 2, too complex for MVP**
+8. **NEW:** How detailed should cost breakdowns be? → **Ranges only, defer exact calcs to broker**
+
+---
+
+**Updated:** 2026-01-09  
+**Insights from:** Move Modeller live testing via browser MCP  
+**Status:** Ready for wireframing and prioritization

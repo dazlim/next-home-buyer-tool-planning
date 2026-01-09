@@ -1,0 +1,203 @@
+# Next Home Buyer Tool - Project Context for Cursor AI
+
+## Project Overview
+
+This is a planning repository for WordPress-based interactive tools for realestate.com.au to help homeowners navigate moving home decisions and connect with Mortgage Choice brokers.
+
+**Platform**: WordPress (realestate.com.au/home-loans/next-home-buyer/)
+**Timeline**: 12-week implementation (Phase 1)
+**Status**: Concept development → Implementation planning
+
+## Key Project Documents
+
+**Strategic Context:**
+- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) - Overall goals, target audience, success metrics
+- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) - Phase 1 implementation details
+- [WORKFLOW.md](WORKFLOW.md) - How we work and collaborate
+
+**Concept Designs:**
+- [concepts/concept-01-interactive-scenario-modeller.md](concepts/concept-01-interactive-scenario-modeller.md)
+- [concepts/concept-02-decision-tree-wizard.md](concepts/concept-02-decision-tree-wizard.md) ✅ Selected for Phase 1
+- [concepts/concept-03-visual-timeline-planner.md](concepts/concept-03-visual-timeline-planner.md)
+- [concepts/concept-04-quick-path-finder.md](concepts/concept-04-quick-path-finder.md) ✅ Selected for Phase 1
+
+**Technical:**
+- [technical-specs/wordpress-constraints.md](technical-specs/wordpress-constraints.md)
+
+## Current Phase
+
+**Phase 1 Implementation**: Building two complementary tools:
+1. **Quick Path Finder** (30-second, 3-question tool) - Top-of-funnel entry
+2. **Decision Wizard** (3-minute conversational flow) - Deeper engagement
+
+Progressive engagement: Quick Path → Decision Wizard → Broker Consultation
+
+## Technical Constraints
+
+- **Platform**: WordPress (existing infrastructure)
+- **Performance**: <2s page load (desktop), <3s (mobile)
+- **Accessibility**: WCAG 2.1 AA compliance required
+- **Design**: Mobile-first responsive
+- **Integration**: Must connect to Mortgage Choice CRM
+- **Analytics**: Track every interaction
+
+## Design System
+
+**Colors:**
+- Teal primary: #006875
+- Teal light: #A7F0F4
+- Coral CTA: #E4002B
+- Navy: #1A2940
+
+**Spacing**: 8px grid system
+**Typography**: 16-18px body, larger headings
+**Approach**: Mobile-first, touch-optimized
+
+## Success Metrics
+
+**Engagement:**
+- Tool Start Rate: >60%
+- Completion Rate: >55% (Quick Path), >45% (Wizard)
+- CTA Click Rate: >30%
+
+**Business:**
+- Lead Generation: 50+ qualified leads/week
+- Lead Quality: >3.5/5 broker rating
+- Tool-to-Appointment: >40%
+
+## AI Specialists Available
+
+This project uses the AI Team Kit with structured specialist roles:
+
+**Available in `ai-team-kit/specialists/`:**
+- `product-manager.md` - User needs, prioritization, business value
+- `design-critic.md` - UX evaluation, concept assessment
+- `principal-engineer.md` - Technical feasibility, architecture
+- `user-researcher.md` - Research planning, insights (customizable)
+
+**Available workflows in `ai-team-kit/workflows/`:**
+- `concept-critique.md` - Full evaluation (PM + Design + Engineering)
+- `technical-review.md` - Feasibility and effort assessment
+
+## When Asked to Act as Specialist
+
+1. **Read the specialist's file**: `ai-team-kit/specialists/[role].md`
+2. **Read required context**: PROJECT_BRIEF.md, IMPLEMENTATION_PLAN.md, relevant concept
+3. **Follow their output formats**: Specified in each specialist file
+4. **Reference project constraints**: WordPress, 12-week timeline, success metrics
+5. **Save deliverables**: To appropriate project folders
+
+Example activation:
+```
+"Act as the Product Manager specialist and analyze Feature X"
+"Act as Design Critic and evaluate Concept 02"
+"Execute the concept-critique workflow on Concept 04"
+```
+
+## Default Behavior
+
+When providing assistance on this project:
+
+1. **Context-Aware**: Reference relevant project documents before responding
+2. **Specific**: Tie recommendations to actual project goals and constraints
+3. **Actionable**: Provide concrete next steps, not just theory
+4. **Format-Conscious**: Use markdown, maintain consistent structure
+5. **Question When Unclear**: Ask clarifying questions rather than guessing
+
+## Output Preferences
+
+**For Concepts:**
+- User journey descriptions
+- Key features and value props
+- Technical approach and feasibility
+- Wireframe descriptions (ASCII or detailed text)
+
+**For Critiques:**
+- Structured evaluations with ratings
+- Specific strengths and weaknesses
+- Actionable recommendations
+- References to evaluation criteria
+
+**For Technical:**
+- WordPress-specific considerations
+- Performance implications
+- Integration requirements
+- Security and accessibility notes
+
+**For Documentation:**
+- Clear headings and structure
+- Examples where helpful
+- Links to related documents
+- Maintained in appropriate folders
+
+## File Organization
+
+```
+next-home-buyer-tool-planning/
+├── ai-team-kit/           ← Portable specialist system
+├── concepts/              ← Design concepts (4 options)
+├── feedback/              ← Stakeholder feedback
+├── design-critiques/      ← Structured evaluations
+├── research/              ← User research and competitive analysis
+└── technical-specs/       ← WordPress and integration specs
+```
+
+## Working Style
+
+**Iteration Approach:**
+1. Diverge: Explore multiple options
+2. Critique: Structured evaluation
+3. Converge: Refine top choices
+4. Validate: Test and verify
+
+**Decision Framework:**
+- User Value (30%)
+- User Experience (25%)
+- Technical Feasibility (20%)
+- Business Impact (15%)
+- Differentiation (10%)
+
+## Special Considerations
+
+**Target Audience:**
+- Homeowners looking to move to next property
+- Uncertain about sell-first vs buy-first
+- Need to understand bridging loans
+- Want to explore before broker conversation
+
+**Business Model:**
+- Lead generation for Mortgage Choice brokers
+- Build trust through education-first approach
+- Progressive engagement funnel (light → deep)
+
+**Competitive Edge:**
+- More engaging than static calculators
+- Less intimidating than immediate broker calls
+- Scenario-specific (not generic mortgage tools)
+- Part of trusted realestate.com.au platform
+
+## Tools and Technologies
+
+**Development:**
+- WordPress (existing platform)
+- JavaScript (interactive components)
+- PHP (WordPress plugins)
+- CSS (responsive design)
+
+**Future Enhancements:**
+- Property valuation API integration
+- Broker matching by location
+- Save/resume functionality
+- Visual Timeline Planner (Concept 03)
+
+## When in Doubt
+
+1. Check PROJECT_BRIEF.md for strategic direction
+2. Check IMPLEMENTATION_PLAN.md for Phase 1 specifics
+3. Reference specialist files for expert perspectives
+4. Consider WordPress constraints
+5. Ask clarifying questions
+
+---
+
+**Remember:** This is a planning phase focusing on Phase 1 implementation (Quick Path Finder + Decision Wizard). All work should drive toward 12-week launch of these two complementary tools.

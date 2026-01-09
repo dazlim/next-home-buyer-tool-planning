@@ -385,11 +385,187 @@ Quick Path Finder (30 sec)
 - Consistent with brand
 - Don't distract from core flow
 
+## Insights from Move Modeller Analysis (Jan 2026)
+
+### What We Learned from Live Testing
+
+**Move Modeller Positioning:**
+- **5-step wizard** taking 5-10 minutes
+- Requires property address and detailed financial data
+- Uses real property valuations (AVM)
+- Serves users ready to buy (high commitment)
+
+**Our Strategic Differentiation:**
+- ✅ **Much faster**: 30 seconds vs 5-10 minutes
+- ✅ **Lower barrier**: No property addresses needed
+- ✅ **Earlier in funnel**: Catches users 6-12 months earlier
+- ✅ **Educational first**: Less transactional
+
+**Key Patterns to Adopt:**
+
+1. **Cost Transparency** (Critical)
+   - Move Modeller shows bridging costs upfront
+   - We MUST include: "Bridging typically costs $2,500-4,000/month"
+   - Example: "For 4 months = $10,000-16,000 total"
+
+2. **Explicit Bridging Option**
+   - Bridging finance is a proven, successful path ($2B+ settlements)
+   - Must be featured prominently, not buried
+   - Educational tooltip: "What is bridging finance?"
+
+3. **Confidence Indicators**
+   - Show that recommendations are directional
+   - Clear disclaimers about limited data
+   - Link to deeper tools for detailed modeling
+
+4. **Multiple User States**
+   - Support "found property" vs "still exploring"
+   - Tool adapts without losing value
+
+5. **Visual Hierarchy**
+   - Large, clear questions (like Move Modeller)
+   - Prominent CTAs
+   - Professional color scheme (teal + navy works)
+
+### Updates Based on Insights
+
+**Updated Question 3: What's your biggest concern?**
+```
+Previous options:
+- Having enough deposit
+- Coordinating the timing
+- Not finding the right property
+- Managing the costs
+
+Add explicit bridging option:
+- Understanding bridging finance ← NEW
+- Having enough deposit
+- Coordinating sell/buy timing ← Clearer language
+- Not finding the right property
+- Managing the overall costs
+```
+
+**Updated Results Template:**
+```
+┌─────────────────────────────────────────────────────────┐
+│  ✨ Your Recommended Path: Buy First with Bridging     │
+│                                                         │
+│  Why this works for you:                                │
+│  • You've found your next home (great!)                 │
+│  • This secures it while you sell                       │
+│  • Timing is handled by the bridging loan               │
+│                                                         │
+│  ──────────────────────────────────────────────────────  │
+│                                                         │
+│  What is bridging finance? ⓘ                            │
+│  A short-term loan that lets you buy your next home    │
+│  before selling your current one, so you don't miss out │
+│  on the right property.                                 │
+│                                                         │
+│  💰 Typical costs:                                      │
+│  • $2,500-4,000 per month                               │
+│  • For 4 months = $10,000-16,000 total                  │
+│  • Plus standard buying costs                           │
+│                                                         │
+│  ✓ Works well if you have: 40%+ equity available       │
+│  ⚠ Requires: Stable income, existing property equity    │
+│                                                         │
+│  ──────────────────────────────────────────────────────  │
+│                                                         │
+│  Next Steps:                                            │
+│  1. Get your current property valued                    │
+│  2. Get pre-approved for bridging loan                  │
+│  3. Make your offer with confidence                     │
+│                                                         │
+│  🎯 [Speak to a Broker - Free Consultation]            │
+│                                                         │
+│  Want more detail?                                      │
+│  [Decision Wizard] [Compare All Scenarios] [Calculate]  │
+│                                                         │
+│  ℹ️ This recommendation is based on limited info.       │
+│     For personalized advice, speak to a broker.        │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+```
+
+**Progressive Engagement Strategy:**
+```
+Quick Path Finder (30s) → Decision Wizard (3 min) → Broker Call
+         ↓                        ↓                       ↓
+    Awareness              Consideration              Decision
+    (Explorers)         (Serious buyers)          (Ready buyers)
+
+Move Modeller: Not a competitor, it's where brokers take qualified leads
+```
+
+### Design System Updates
+
+Based on Move Modeller analysis:
+
+**Colors:**
+- Primary: Teal #00A6B2 (professional, trustworthy)
+- Accent: Dark navy for text
+- Success: Green for positive indicators
+- Warning: Amber for considerations
+- Background: White with light grey panels
+
+**Typography:**
+- H1: 48-56px (Hero)
+- H2: 32-36px (Results headline)
+- Body: 16-18px (Questions)
+- Small: 14px (Helper text)
+- All: High contrast for accessibility
+
+**Components:**
+- Material-UI style (modern, accessible)
+- Large touch targets (48px+ buttons)
+- Currency formatting automatic
+- Progress indicators
+- Educational tooltips
+
+**Mobile-First:**
+- Stack vertically on mobile
+- Large, thumb-friendly buttons
+- Minimal scrolling required
+- Fast loading (<2s)
+
+### Technical Notes
+
+**Phase 1 (MVP):**
+- ✅ 3 questions, single screen
+- ✅ Bridging option prominent
+- ✅ Cost transparency in results
+- ✅ Educational tooltips
+- ✅ Lead capture CTA
+- ✅ Link to Decision Wizard
+
+**Phase 2 (Future):**
+- Consider property address lookup (optional)
+- Equity calculator (simple)
+- Save via email link
+- Social proof ("Users like you chose...")
+- A/B test question variations
+
+**NOT Copying from Move Modeller:**
+- ❌ Required property addresses
+- ❌ Multi-step wizard (stay single-screen)
+- ❌ Detailed financial inputs
+- ❌ Loan application feel
+
+**Key Principle:** Lower barrier than Move Modeller, feed leads to it
+
+---
+
 ## Open Questions
-1. Is 3 questions enough to give valuable recommendations?
-2. Should we collect email before showing results? (vs after)
-3. How do we handle "no clear answer" scenarios?
-4. Should this replace or complement more complex tools?
-5. What's the right balance of simplicity vs usefulness?
-6. Do we need a "not sure" option for each question?
-7. Should we test multiple question variations?
+1. ~~Is 3 questions enough to give valuable recommendations?~~ **✅ Validated by Move Modeller success**
+2. Should we collect email before showing results? (vs after) → **After** (lower barrier)
+3. How do we handle "no clear answer" scenarios? → **"Speak to broker" option**
+4. ~~Should this replace or complement more complex tools?~~ **✅ Complement (feed to Decision Wizard/Broker)**
+5. What's the right balance of simplicity vs usefulness? → **Simple + cost transparency**
+6. Do we need a "not sure" option for each question? → **Yes, add to Question 2 & 3**
+7. Should we test multiple question variations? → **Yes, post-launch A/B testing**
+
+---
+
+**Updated:** 2026-01-09  
+**Insights from:** Move Modeller live testing via browser MCP
